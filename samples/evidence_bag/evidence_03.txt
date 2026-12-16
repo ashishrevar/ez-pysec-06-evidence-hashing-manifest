@@ -1,0 +1,1 @@
+Disk partition table MBR synthetic record #3.
